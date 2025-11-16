@@ -1,0 +1,19 @@
+{
+  "name": "radar_project",
+  "version": "1.0.0",
+  "description": "RSV82 Radar CAN bus integration for ROS 2 Humble",
+  "main": "src/mock/can-simulator.js",
+  "scripts": {
+    "start": "node src/mock/can-simulator.js",
+    "dev": "nodemon src/mock/can-simulator.js",
+    "server": "node src/ethernet/tcp-server.js"
+  },
+  "dependencies": {
+    "socketcan": "^2.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  },
+  "author": "Your Name",
+  "license": "ISC"
+}
